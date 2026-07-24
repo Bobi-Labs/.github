@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bobi Labs, Facebook personal profile cover</title>
+<style>
+  /* Facebook PERSONAL PROFILE cover, 1702x630 (2x of the 851x315 display box).
+     Different from the Page cover, which is 820x312. The ratios are 2.70:1 and
+     2.63:1, close enough to look interchangeable and far enough apart to crop
+     badly if you swap them.
+
+     Two constraints:
+     1. The profile photo overlaps the bottom LEFT on desktop, so that corner
+        must stay empty.
+     2. Mobile shows a narrower centre slice, cutting the left and right edges.
+     A centred lockup satisfies both, nudged up so the lower band stays clear. */
+  html, body { margin: 0; padding: 0; overflow: hidden; }
+
+  body {
+    width: 1702px;
+    height: 630px;
+    background: #08080e;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .banner {
+    position: relative;
+    width: 1702px; height: 630px; overflow: hidden;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    /* content sits above centre, leaving the lower band for the avatar */
+    padding-bottom: 92px;
+    box-sizing: border-box;
+    background:
+      radial-gradient(780px 560px at 50% 24%, rgba(139, 92, 246, 0.17), transparent 68%),
+      radial-gradient(940px 620px at 50% 100%, rgba(99, 102, 241, 0.06), transparent 62%),
+      linear-gradient(180deg, #0c0c15 0%, #08080e 100%);
+  }
+
+  .mark { position: relative; width: 112px; height: 112px; }
+  .mark .glow {
+    position: absolute; left: 50%; top: 50%;
+    width: 310px; height: 310px; margin: -155px 0 0 -155px; border-radius: 50%;
+    background: radial-gradient(circle,
+      rgba(172,88,245,.3) 0%, rgba(139,92,246,.12) 40%, rgba(139,92,246,0) 68%);
+  }
+  .mark img { position: relative; display: block; width: 112px; height: 112px; }
+
+  .eyebrow {
+    margin-top: 24px;
+    font-size: 11.5px; font-weight: 600; letter-spacing: .3em;
+    text-transform: uppercase; color: #8b87a3;
+  }
+
+  .name {
+    margin-top: 15px;
+    font-size: 74px; line-height: 1; font-weight: 600;
+    letter-spacing: -.025em; color: #f4f4f9;
+  }
+
+  .deck {
+    margin-top: 19px;
+    font-size: 18.5px; line-height: 1.6; font-weight: 400;
+    color: #9c9cb2; text-align: center;
+  }
+
+  .rule {
+    margin-top: 26px; width: 620px; height: 1px;
+    background: linear-gradient(90deg,
+      rgba(255,255,255,.02) 0%, rgba(139,92,246,.42) 26%,
+      rgba(168,85,247,.62) 50%, rgba(139,92,246,.42) 74%,
+      rgba(255,255,255,.02) 100%);
+  }
+
+  .folio {
+    margin-top: 16px;
+    font-size: 11.5px; font-weight: 600; letter-spacing: .2em;
+    text-transform: uppercase; color: #8e8ea6;
+  }
+  .folio .slash { color: rgba(139,92,246,.75); padding: 0 12px; font-weight: 400; }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="mark">
+      <div class="glow"></div>
+      <img src="./orb.png" alt="Bobi Labs">
+    </div>
+    <div class="eyebrow">Independent product studio</div>
+    <div class="name">Bobi Labs</div>
+    <div class="deck">
+      Sixteen years in product management, now writing the code too.<br>
+      Building the system a team knows it needs and never gets to.
+    </div>
+    <div class="rule"></div>
+    <div class="folio">
+      Product strategy<span class="slash">/</span>Full stack build<span class="slash">/</span>Ops platforms
+    </div>
+  </div>
+</body>
+</html>
