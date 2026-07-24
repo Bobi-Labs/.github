@@ -1,9 +1,11 @@
-# Bobi Labs
+<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/banner.png" alt="Bobi Labs, an independent product studio" width="100%">
 
 **An independent product studio run by [Matthew Barta](https://github.com/AngeredBees).**
 Sixteen years of product management, now writing the code as well as the spec.
 
-The work is usually the system a team knows it needs and never gets to. The ops platform. The internal tool. The thing that finally replaces a spreadsheet nobody trusts anymore. Scoped tight, built in four to eight week increments, shipped rather than planned.
+The work is usually the system a team knows it needs and never gets to. The ops platform. The internal tool. The thing that finally replaces a spreadsheet nobody trusts anymore.
+
+Cadence follows the work: two week sprints where the shape is clear, longer arcs where it is not. What does not move is that each one ends with something running.
 
 ## Open source
 
@@ -16,6 +18,8 @@ A task board that runs entirely in your browser. No account, no server, no netwo
 Board and list views, a deliverables tab for tracking what actually shipped, markdown descriptions, quick-add parsing that turns `fix invoice !high #bug due:fri` into a filed card, JSON import and export, and a File System Access adapter that writes changes straight to a file on disk, so a board can live in a synced folder or a git repo.
 
 Live at **[bobilabs.dev/worktracker](https://bobilabs.dev/worktracker)**.
+
+<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/work-tracker.png" alt="The Bobi Tracker board, dark theme" width="100%">
 
 ### [cascadia-forestry-demo](https://github.com/Bobi-Labs/cascadia-forestry-demo)
 
@@ -41,7 +45,7 @@ These run in production or under contract, so the code is not public. The write-
 
 ## Work together
 
-Engagements run in phases, scoped to ship in four to eight weeks, fixed bid so the number does not move on you.
+Engagements run in phases, fixed bid per phase, so the number does not move on you. Scope and cadence get set against the actual work rather than a template.
 
 Start with a scoping call at **[freelance.bobilabs.dev/work-with-us](https://freelance.bobilabs.dev/work-with-us)**. You get a written memo within 48 hours either way.
 
