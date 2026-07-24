@@ -27,6 +27,14 @@ Live at **[bobilabs.dev/worktracker](https://bobilabs.dev/worktracker)**.
 
 Read-only demo of a forestry operations platform. Crews, sites, deliverables and billing, running entirely on synthetic data. The source is here to read; the write-up is [on the studio site](https://bobilabs.dev/work/cascadia-forestry).
 
+### [bobi-stack-template](https://github.com/Bobi-Labs/bobi-stack-template)
+
+`TypeScript` · `Next.js` · `Supabase` · the scaffold behind the rest
+
+The delivery scaffold every project above starts from. A typed query and mutation registry where database types flow end to end, so a schema change surfaces as a compile error rather than a runtime surprise. Auth helpers that make the complete check the easy one. A heuristic security scanner, `./ops.sh audit-security`, written after a real incident and calibrated against six codebases until the clean ones reported clean.
+
+Opinionated on purpose, and the reasoning is written down: `CHANGELOG.md` records why each pattern earned its place, and `docs/recipes/` holds the ones learned the hard way.
+
 ## Built for clients, written up elsewhere
 
 These run in production or under contract, so the code is not public. The write-ups are.
