@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bobi Labs, X header</title>
+<style>
+  /* X header, 1500x500 (3:1).
+     Two constraints drive this layout and neither applies to the GitHub banner:
+     1. The avatar is a ~133px circle anchored bottom-left, overlapping the
+        header. Nothing readable may sit below y=400 or left of x=250 down there.
+     2. X re-crops vertically at narrow viewports, so the composition is pulled
+        toward the vertical middle rather than filling the full height. */
+  html, body { margin: 0; padding: 0; overflow: hidden; }
+
+  body {
+    width: 1500px;
+    height: 500px;
+    background: #08080e;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .banner {
+    position: relative;
+    width: 1500px;
+    height: 500px;
+    overflow: hidden;
+    background:
+      radial-gradient(700px 520px at 84% 50%, rgba(139, 92, 246, 0.16), transparent 66%),
+      radial-gradient(760px 560px at 2% 0%, rgba(99, 102, 241, 0.05), transparent 64%),
+      linear-gradient(180deg, #0c0c15 0%, #08080e 100%);
+  }
+
+  .divider {
+    position: absolute;
+    left: 1010px; top: 0;
+    width: 1px; height: 500px;
+    background: linear-gradient(180deg,
+      rgba(255,255,255,0) 0%, rgba(255,255,255,.085) 24%,
+      rgba(255,255,255,.085) 76%, rgba(255,255,255,0) 100%);
+  }
+
+  /* Held to y 118..372: clear of the avatar and of vertical re-crop. */
+  .column { position: absolute; left: 96px; top: 118px; width: 850px; }
+
+  .eyebrow {
+    display: flex; align-items: center;
+    font-size: 11px; font-weight: 600; letter-spacing: .3em;
+    text-transform: uppercase; color: #8b87a3;
+  }
+  .eyebrow .dot {
+    width: 5px; height: 5px; border-radius: 50%; margin-right: 13px;
+    background: #b467f5; box-shadow: 0 0 8px rgba(180,103,245,.85);
+  }
+
+  .name {
+    margin-top: 22px;
+    font-size: 72px; line-height: 1; font-weight: 600;
+    letter-spacing: -.025em; color: #f4f4f9;
+  }
+
+  .deck {
+    margin-top: 22px;
+    font-size: 18px; line-height: 1.6; font-weight: 400; color: #9c9cb2;
+  }
+
+  .rule {
+    margin-top: 30px; width: 780px; height: 1px;
+    background: linear-gradient(90deg,
+      rgba(168,85,247,.62) 0%, rgba(139,92,246,.3) 14%,
+      rgba(255,255,255,.11) 38%, rgba(255,255,255,.03) 100%);
+  }
+
+  .folio {
+    margin-top: 17px; width: 780px;
+    display: flex; align-items: baseline; justify-content: space-between;
+    font-size: 11.5px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase;
+  }
+  .capabilities { color: #8e8ea6; white-space: nowrap; }
+  .capabilities .slash { color: rgba(139,92,246,.75); padding: 0 11px; font-weight: 400; }
+  .byline { color: #b6b6c9; white-space: nowrap; }
+  .byline .by { color: #6a6a80; font-weight: 500; padding-right: 7px; }
+
+  .mark { position: absolute; left: 1128px; top: 128px; width: 244px; height: 244px; }
+  .mark .glow {
+    position: absolute; left: 50%; top: 50%;
+    width: 430px; height: 430px; margin: -215px 0 0 -215px; border-radius: 50%;
+    background: radial-gradient(circle,
+      rgba(172,88,245,.26) 0%, rgba(139,92,246,.11) 40%, rgba(139,92,246,0) 68%);
+  }
+  .mark img { position: relative; display: block; width: 244px; height: 244px; }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="divider"></div>
+    <div class="column">
+      <div class="eyebrow"><span class="dot"></span>Independent product studio</div>
+      <div class="name">Bobi Labs</div>
+      <div class="deck">
+        Sixteen years in product management, now writing the code too.<br>
+        Building the system a team knows it needs and never gets to.
+      </div>
+      <div class="rule"></div>
+      <div class="folio">
+        <div class="capabilities">
+          Product strategy<span class="slash">/</span>Full stack build<span class="slash">/</span>Ops platforms
+        </div>
+        <div class="byline"><span class="by">By</span>Matthew Barta</div>
+      </div>
+    </div>
+    <div class="mark">
+      <div class="glow"></div>
+      <img src="./orb.png" alt="Bobi Labs">
+    </div>
+  </div>
+</body>
+</html>
