@@ -1,21 +1,48 @@
 # Bobi Labs
 
-Independent product studio. We ship the systems your team can't get to.
+**An independent product studio run by [Matthew Barta](https://github.com/AngeredBees).**
+Sixteen years of product management, now writing the code as well as the spec.
 
-PM-led with two senior engineering co-founders. Phase-based fixed-bid pricing, half-up-front kickoff per phase, scoped to ship in 4 to 8 week increments. Founded 2025, based in Lisbon, working globally.
+The work is usually the system a team knows it needs and never gets to. The ops platform. The internal tool. The thing that finally replaces a spreadsheet nobody trusts anymore. Scoped tight, built in four to eight week increments, shipped rather than planned.
 
-## Studio sites
+## Open source
 
-- [bobilabs.dev](https://bobilabs.dev). Studio site, capabilities, case studies.
-- [mastjoba.dev](https://mastjoba.dev). Matthew's personal portfolio.
+### [work-tracker-free](https://github.com/Bobi-Labs/work-tracker-free)
 
-## Public showcases
+`MIT` · `TypeScript` · `Next.js` · nothing to sign into
 
-- **Cascadia Forestry Platform**. Full-stack ops platform, slider demo with synthetic-data screenshots. [bobilabs.dev/work/cascadia-forestry](https://bobilabs.dev/work/cascadia-forestry).
-- **Tweet Pulse**. Polymarket intelligence dashboard, live at [elontweetpulse.com](https://elontweetpulse.com). [bobilabs.dev/work/tweet-pulse](https://bobilabs.dev/work/tweet-pulse).
-- **Work Tracker**. Productized Kanban for studios. Live demo at [bobilabs.dev/worktracker/tracker](https://bobilabs.dev/worktracker/tracker) (anon-SELECT-only, daily reset, click around without signing up).
-- **Meeting Co-Pilot**. Internal real-time meeting copilot used on contract calls. [bobilabs.dev/work/call-bobi](https://bobilabs.dev/work/call-bobi).
+A task board that runs entirely in your browser. No account, no server, no network. The privacy claim is enforced rather than promised: the app ships a content security policy that blocks outbound connections, so it cannot phone home even by accident.
 
-## Engagements
+Board and list views, a deliverables tab for tracking what actually shipped, markdown descriptions, quick-add parsing that turns `fix invoice !high #bug due:fri` into a filed card, JSON import and export, and a File System Access adapter that writes changes straight to a file on disk, so a board can live in a synced folder or a git repo.
 
-Drop us a line at [bobilabs.dev/work-with-us](https://freelance.bobilabs.dev/work-with-us). 60-min scoping call, written memo within 48 hours, half-up-front to start.
+Live at **[bobilabs.dev/worktracker](https://bobilabs.dev/worktracker)**.
+
+### [cascadia-forestry-demo](https://github.com/Bobi-Labs/cascadia-forestry-demo)
+
+`TypeScript` · `Next.js` · `Supabase` · row-level security
+
+Read-only demo of a forestry operations platform. Crews, sites, deliverables and billing, running entirely on synthetic data. The source is here to read; the write-up is [on the studio site](https://bobilabs.dev/work/cascadia-forestry).
+
+## Built for clients, written up elsewhere
+
+These run in production or under contract, so the code is not public. The write-ups are.
+
+| Project | What it is |
+|---|---|
+| [Cascadia Forestry Platform](https://bobilabs.dev/work/cascadia-forestry) | Full-stack operations platform. Crew scheduling, site tracking, deliverables, invoicing. |
+| [Tweet Pulse](https://bobilabs.dev/work/tweet-pulse) | Prediction-market intelligence dashboard. Live at [elontweetpulse.com](https://elontweetpulse.com). |
+| [Meeting Co-Pilot](https://bobilabs.dev/work/call-bobi) | Real-time meeting assistant that reads a project knowledge base and answers questions mid-call. |
+
+## Elsewhere
+
+- **[bobilabs.dev](https://bobilabs.dev)** for the studio, capabilities and case studies
+- **[mastjoba.dev](https://mastjoba.dev)** for Matthew's portfolio and writing on product development
+- **[linkedin.com/in/matthewbarta](https://linkedin.com/in/matthewbarta)** for LinkedIn
+
+## Work together
+
+Engagements run in phases, scoped to ship in four to eight weeks, fixed bid so the number does not move on you.
+
+Start with a scoping call at **[freelance.bobilabs.dev/work-with-us](https://freelance.bobilabs.dev/work-with-us)**. You get a written memo within 48 hours either way.
+
+Or email **matthew@bobilabs.dev**.
