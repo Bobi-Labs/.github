@@ -31,6 +31,16 @@ Build-it-yourself by design. If that is more than you want to take on, [we build
 
 <img src="https://raw.githubusercontent.com/Bobi-Labs/call-bobi/main/docs/img/hud.png" alt="The Meeting Co-Pilot HUD surfacing a grounded answer mid-call" width="100%">
 
+### [bobi-pursuit](https://github.com/Bobi-Labs/bobi-pursuit)
+
+`MIT` · `TypeScript` · local-first · no accounts
+
+Bobi-Pursuit: a job pipeline that runs entirely in your browser. Capture postings, score them against tracks you describe in your own words, and keep every judgement and every outbound human. The free tier needs no key and no server; bring your own Anthropic key and the model reads your track descriptions instead of just matching keywords.
+
+Try it live at **[pursuit.bobilabs.dev](https://pursuit.bobilabs.dev)**. If you want the always-on version with scrapers and a scoring cron watching the boards for you, [that is a bespoke build we do](https://bobilabs.dev). The write-up is [on the studio site](https://bobilabs.dev/work/pursuit).
+
+<img src="https://raw.githubusercontent.com/Bobi-Labs/bobi-pursuit/main/docs/03-pipeline.png" alt="The Bobi-Pursuit pipeline board with scored postings" width="100%">
+
 ### [bobi-stack-template](https://github.com/Bobi-Labs/bobi-stack-template)
 
 `TypeScript` · `Next.js` · `Supabase` · the scaffold behind the rest
