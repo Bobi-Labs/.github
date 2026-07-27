@@ -23,9 +23,13 @@ Live at **[bobilabs.dev/worktracker](https://bobilabs.dev/worktracker)**.
 
 ### [call-bobi](https://github.com/Bobi-Labs/call-bobi)
 
-`MIT` · `TypeScript` · bring your own key
+`MIT` · `TypeScript` · bring your own key · nothing hosted
 
-Meeting Co-Pilot: a real-time meeting assistant that reads a knowledge folder you write and surfaces grounded, read-aloud-ready answers mid-call. Build-it-yourself and purpose-agnostic, with a sample project and a no-spend demo mode included. If building it yourself is more than you want to take on, [we build bespoke versions](https://bobilabs.dev) too. The write-up is [on the studio site](https://bobilabs.dev/work/call-bobi).
+Meeting Co-Pilot: a real-time meeting assistant that listens to your call, reads a knowledge folder you write, and surfaces grounded answers you can read aloud when you need them. Deepgram speech to text, a two-stage LLM pipeline that keeps inference cost sane, and a purpose-agnostic design: the knowledge folder decides what it is good at. Ships with a sample project and a no-spend demo mode, so you can watch it work before an API key exists.
+
+Build-it-yourself by design. If that is more than you want to take on, [we build bespoke versions](https://bobilabs.dev) too. The write-up is [on the studio site](https://bobilabs.dev/work/call-bobi).
+
+<img src="https://raw.githubusercontent.com/Bobi-Labs/call-bobi/main/docs/img/hud.png" alt="The Meeting Co-Pilot HUD surfacing a grounded answer mid-call" width="100%">
 
 ### [bobi-stack-template](https://github.com/Bobi-Labs/bobi-stack-template)
 
