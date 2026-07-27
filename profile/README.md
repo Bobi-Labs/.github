@@ -21,6 +21,12 @@ Live at **[bobilabs.dev/worktracker](https://bobilabs.dev/worktracker)**.
 
 <img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/work-tracker.png" alt="The Bobi Tracker board, dark theme" width="100%">
 
+### [call-bobi](https://github.com/Bobi-Labs/call-bobi)
+
+`MIT` · `TypeScript` · bring your own key
+
+Meeting Co-Pilot: a real-time meeting assistant that reads a knowledge folder you write and surfaces grounded, read-aloud-ready answers mid-call. Build-it-yourself and purpose-agnostic, with a sample project and a no-spend demo mode included. If building it yourself is more than you want to take on, [we build bespoke versions](https://bobilabs.dev) too. The write-up is [on the studio site](https://bobilabs.dev/work/call-bobi).
+
 ### [bobi-stack-template](https://github.com/Bobi-Labs/bobi-stack-template)
 
 `TypeScript` · `Next.js` · `Supabase` · the scaffold behind the rest
@@ -37,7 +43,6 @@ These run in production or under contract, so the code is not public. The write-
 |---|---|
 | [Cascadia Forestry Platform](https://bobilabs.dev/work/cascadia-forestry) | Full-stack operations platform. Crew scheduling, site tracking, deliverables, invoicing. [Try the read-only demo](https://bobilabs.dev/forestry-demo), running entirely on synthetic data. |
 | [Tweet Pulse](https://bobilabs.dev/work/tweet-pulse) | Prediction-market intelligence dashboard. Live at [elontweetpulse.com](https://elontweetpulse.com). |
-| [Meeting Co-Pilot](https://bobilabs.dev/work/call-bobi) | Real-time meeting assistant that reads a project knowledge base and answers questions mid-call. |
 
 ## Elsewhere
 
