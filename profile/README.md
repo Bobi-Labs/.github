@@ -1,15 +1,4 @@
-<img src="http
-### [bobi-stack-template](https://github.com/Bobi-Labs/bobi-stack-template)
-
-`MIT` · `TypeScript` · `Next.js` · `Supabase` · `Claude Code`
-
-A starter kit for building web apps with Claude Code. A working Next.js and Supabase app, the rules and skills an AI coding agent needs to build in it safely, and optional add-ons you pick at setup.
-
-An AI agent writes code fast and checks it badly, so the default path is the safe one. Project settings deny reading secret files, force pushes and piping downloaded scripts into a shell, and two guard hooks add the checks a rule pattern cannot make. Every list renders one of six data states from one function, so a failed query never looks like an empty table. Database errors land on the field they belong to. Dates survive time zones and daylight-saving changes.
-
-Seven optional add-ons, each tested on a fresh clone and read for safety before it is listed: a second brain, an estate map, a tool box, a taskboard, a security view, a tutor and a lessons log. Clone it and run `./ops.sh dev` to see it working on generated data, with no account needed. More at **[bobistack.bobilabs.dev](https://bobistack.bobilabs.dev)**.
-
-s://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/banner.png" alt="Bobi Labs, an independent product studio" width="100%">
+<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/banner.png" alt="Bobi Labs, an independent product studio" width="100%">
 
 **An independent product studio run by [Matthew Barta](https://github.com/AngeredBees).**
 Sixteen years of product management, now writing the code as well as the spec.
@@ -19,6 +8,16 @@ The work is usually the system a team knows it needs and never gets to. The ops 
 Cadence follows the work: two week sprints where the shape is clear, longer arcs where it is not. What does not move is that each one ends with something running.
 
 ## Open source
+
+### [bobi-stack-template](https://github.com/Bobi-Labs/bobi-stack-template)
+
+`MIT` · `TypeScript` · `Next.js` · `Supabase` · `Claude Code`
+
+A starter kit for building web apps with Claude Code. A working Next.js and Supabase app, the rules and skills an AI coding agent needs to build in it safely, and optional add-ons you pick at setup.
+
+An AI agent writes code fast and checks it badly, so the default path is the safe one. Project settings deny reading secret files, force pushes and piping downloaded scripts into a shell, and two guard hooks add the checks a rule pattern cannot make. Every list renders one of six data states from one function, so a failed query never looks like an empty table. Database errors land on the field they belong to. Dates survive time zones and daylight-saving changes.
+
+Seven optional add-ons, each tested on a fresh clone and read for safety before it is listed: a second brain, an estate map, a tool box, a taskboard, a security view, a tutor and a lessons log. Clone it and run `./ops.sh dev` to see it working on generated data, with no account needed. More at **[bobistack.bobilabs.dev](https://bobistack.bobilabs.dev)**.
 
 ### [work-tracker-free](https://github.com/Bobi-Labs/work-tracker-free)
 
