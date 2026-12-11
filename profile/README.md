@@ -1,4 +1,15 @@
-<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/banner.png" alt="Bobi Labs, an independent product studio" width="100%">
+<img src="http
+### [bobi-stack-template](https://github.com/Bobi-Labs/bobi-stack-template)
+
+`MIT` · `TypeScript` · `Next.js` · `Supabase` · `Claude Code`
+
+A starter kit for building web apps with Claude Code. A working Next.js and Supabase app, the rules and skills an AI coding agent needs to build in it safely, and optional add-ons you pick at setup.
+
+An AI agent writes code fast and checks it badly, so the default path is the safe one. Project settings deny reading secret files, force pushes and piping downloaded scripts into a shell, and two guard hooks add the checks a rule pattern cannot make. Every list renders one of six data states from one function, so a failed query never looks like an empty table. Database errors land on the field they belong to. Dates survive time zones and daylight-saving changes.
+
+Seven optional add-ons, each tested on a fresh clone and read for safety before it is listed: a second brain, an estate map, a tool box, a taskboard, a security view, a tutor and a lessons log. Clone it and run `./ops.sh dev` to see it working on generated data, with no account needed. More at **[bobistack.bobilabs.dev](https://bobistack.bobilabs.dev)**.
+
+s://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/banner.png" alt="Bobi Labs, an independent product studio" width="100%">
 
 **An independent product studio run by [Matthew Barta](https://github.com/AngeredBees).**
 Sixteen years of product management, now writing the code as well as the spec.
@@ -21,16 +32,6 @@ Live at **[bobilabs.dev/worktracker](https://bobilabs.dev/worktracker)**.
 
 <img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/work-tracker.png" alt="The Bobi Tracker board, dark theme" width="100%">
 
-### [call-bobi](https://github.com/Bobi-Labs/call-bobi)
-
-`MIT` · `TypeScript` · bring your own key · nothing hosted
-
-Meeting Co-Pilot: a real-time meeting assistant that listens to your call, reads a knowledge folder you write, and surfaces grounded answers you can read aloud when you need them. Deepgram speech to text, a two-stage LLM pipeline that keeps inference cost sane, and a purpose-agnostic design: the knowledge folder decides what it is good at. Ships with a sample project and a no-spend demo mode, so you can watch it work before an API key exists.
-
-Build-it-yourself by design. If that is more than you want to take on, [we build bespoke versions](https://bobilabs.dev) too. The write-up is [on the studio site](https://bobilabs.dev/work/call-bobi).
-
-<img src="https://raw.githubusercontent.com/Bobi-Labs/call-bobi/main/docs/img/hud.png" alt="The Meeting Co-Pilot HUD surfacing a grounded answer mid-call" width="100%">
-
 ### [bobi-pursuit](https://github.com/Bobi-Labs/bobi-pursuit)
 
 `MIT` · `TypeScript` · local-first · no accounts
@@ -41,13 +42,17 @@ Try it live at **[pursuit.bobilabs.dev](https://pursuit.bobilabs.dev)**. If you 
 
 <img src="https://raw.githubusercontent.com/Bobi-Labs/bobi-pursuit/main/docs/03-pipeline.png" alt="The Bobi-Pursuit pipeline board with scored postings" width="100%">
 
-### [bobi-stack-template](https://github.com/Bobi-Labs/bobi-stack-template)
+### [bobi-between](https://github.com/Bobi-Labs/bobi-between)
 
-`TypeScript` · `Next.js` · `Supabase` · the scaffold behind the rest
+`MIT` · early spike · runs locally · bring your own keys
 
-The delivery scaffold every project above starts from. A typed query and mutation registry where database types flow end to end, so a schema change surfaces as a compile error rather than a runtime surprise. Auth helpers that make the complete check the easy one. A heuristic security scanner, `./ops.sh audit-security`, written after a real incident and calibrated against six codebases until the clean ones reported clean.
+A live call translator that also helps you answer. When the other person speaks, you see what they said in your language, with two short replies you can say back in theirs and yours underneath. Replies never make up facts, numbers, dates or promises. It is the start of the project, built in the open: a spec and a command-line spike today, no app to install yet.
 
-Opinionated on purpose, and the reasoning is written down: `CHANGELOG.md` records why each pattern earned its place, and `docs/recipes/` holds the ones learned the hard way.
+### [mods](https://github.com/Bobi-Labs/mods)
+
+`MIT` · Claude Code plugins · security-reviewed
+
+Three changes to Claude Code's own interface. Prompt-Bobi adds a button that rewrites a rough draft into a clear prompt, and asks first when only you know the answer. The usage band shows the project name and today's share of the weekly usage limit against a daily budget. The theme brings the Bobi Labs palette to the desktop app, dark and light.
 
 ## Built for clients, written up elsewhere
 
