@@ -27,9 +27,9 @@ A task board that runs entirely in your browser. No account, no server, no netwo
 
 Board and list views, a deliverables tab for tracking what actually shipped, markdown descriptions, quick-add parsing that turns `fix invoice !high #bug due:fri` into a filed card, JSON import and export, and a File System Access adapter that writes changes straight to a file on disk, so a board can live in a synced folder or a git repo.
 
-Live at **[bobilabs.dev/worktracker](https://bobilabs.dev/worktracker)**.
+Live at **[bobilabs.dev/worktracker/app](https://bobilabs.dev/worktracker/app)**.
 
-<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/work-tracker.png" alt="The Bobi Tracker board, dark theme" width="100%">
+<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/work-tracker.png" alt="The Bobi Tracker board in the dark theme: five kanban columns of cards over a banner of thin drawn stems" width="100%">
 
 ### [bobi-pursuit](https://github.com/Bobi-Labs/bobi-pursuit)
 
