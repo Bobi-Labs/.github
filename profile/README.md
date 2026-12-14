@@ -19,6 +19,8 @@ An AI agent writes code fast and checks it badly, so the default path is the saf
 
 Seven optional add-ons, each tested on a fresh clone and read for safety before it is listed: a second brain, an estate map, a tool box, a taskboard, a security view, a tutor and a lessons log. Mods for Claude Code itself ship separately as plugins from **[Bobi-Labs/mods](https://github.com/Bobi-Labs/mods)**. Sign-in screens are next. Clone it, run `pnpm install` and `./ops.sh dev`, and it works on generated data with no account needed. More at **[bobistack.bobilabs.dev](https://bobistack.bobilabs.dev)**.
 
+<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/bobi-stack.png" alt="The Bobi Stack site: Build with Claude Code, safely, from the first session, beside a drawn stem of the add-ons" width="100%">
+
 ### [work-tracker-free](https://github.com/Bobi-Labs/work-tracker-free)
 
 `MIT` · `TypeScript` · `Next.js` · nothing to sign into
@@ -37,7 +39,7 @@ Live at **[bobilabs.dev/worktracker/app](https://bobilabs.dev/worktracker/app)**
 
 Bobi-Pursuit: a job pipeline that runs entirely in your browser. Capture postings, score them against tracks you describe in your own words, and keep every judgement and every outbound human. The free tier needs no key and no server; bring your own Anthropic key and the model reads your track descriptions instead of just matching keywords.
 
-Try it live at **[pursuit.bobilabs.dev](https://pursuit.bobilabs.dev)**. If you want the always-on version with scrapers and a scoring cron watching the boards for you, [that is a bespoke build we do](https://bobilabs.dev). The write-up is [on the studio site](https://bobilabs.dev/work/pursuit).
+Try it live at **[pursuit.bobilabs.dev](https://pursuit.bobilabs.dev)**. The self-hosted edition adds scheduled ingestion from job-board APIs and feeds. The write-up is [on the studio site](https://bobilabs.dev/work/pursuit).
 
 <img src="https://raw.githubusercontent.com/Bobi-Labs/bobi-pursuit/main/docs/03-pipeline.png" alt="The Bobi-Pursuit pipeline board with scored postings" width="100%">
 
@@ -47,11 +49,15 @@ Try it live at **[pursuit.bobilabs.dev](https://pursuit.bobilabs.dev)**. If you 
 
 A live call translator that also helps you answer. When the other person speaks, you see what they said in your language, with two short replies you can say back in theirs and yours underneath. Replies never make up facts, numbers, dates or promises. It is the start of the project, built in the open: a spec and a command-line spike today, no app to install yet.
 
+<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/bobi-between.png" alt="Bobi Between by Bobi Labs: live call translator, what they said in your language, and two replies you can say back in theirs" width="100%">
+
 ### [mods](https://github.com/Bobi-Labs/mods)
 
 `MIT` · Claude Code plugins · security-reviewed
 
 Three changes to Claude Code's own interface. Prompt-Bobi adds a button that rewrites a rough draft into a clear prompt, and asks first when only you know the answer. The usage band shows the project name and today's share of the weekly usage limit against a daily budget. The theme brings the Bobi Labs palette to the desktop app, dark and light.
+
+<!-- Mods image: add when its page publishes. -->
 
 ## Built for clients, written up elsewhere
 
@@ -73,5 +79,3 @@ These run in production or under contract, so the code is not public. The write-
 Engagements run in phases, fixed bid per phase, so the number does not move on you. Scope and cadence get set against the actual work rather than a template.
 
 Start with a scoping call at **[freelance.bobilabs.dev/work-with-us](https://freelance.bobilabs.dev/work-with-us)**. You get a written memo within 48 hours either way.
-
-Or email **matthew@bobilabs.dev**.
