@@ -57,7 +57,7 @@ A live call translator that also helps you answer. When the other person speaks,
 
 Four changes to Claude Code's own interface. Prompt-Bobi adds a button that rewrites a rough draft into a clear prompt, and asks first when only you know the answer. The usage band shows the project name and today's share of the weekly usage limit against a daily budget. The theme brings the Bobi Labs palette to the desktop app, dark and light. Chime gives each project its own sound when Claude finishes and when it needs you.
 
-<!-- Mods image: add when its page publishes. -->
+<img src="https://raw.githubusercontent.com/Bobi-Labs/mods/main/docs/images/theme-dark.png" alt="Illustration: a Claude Code session in the Bobi Labs dark theme, with the Prompt-Bobi button above the message box and the usage band below it" width="100%">
 
 ## Built for clients, written up elsewhere
 
