@@ -49,7 +49,7 @@ Try it live at **[pursuit.bobilabs.dev](https://pursuit.bobilabs.dev)**. The sel
 
 A live call translator that also helps you answer. When the other person speaks, you see what they said in your language, with two short replies you can say back in theirs and yours underneath. Replies never make up facts, numbers, dates or promises. It is the start of the project, built in the open: a spec and a command-line spike today, no app to install yet.
 
-<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/bobi-between.png" alt="Bobi Between by Bobi Labs: live call translator, what they said in your language, and two replies you can say back in theirs" width="100%">
+<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/bobi-between-run.png" alt="Bobi Between terminal run: three German lines from a first business call, each translated into English, with two replies to say back in German and their English meaning." width="100%">
 
 ### [mods](https://github.com/Bobi-Labs/mods)
 
