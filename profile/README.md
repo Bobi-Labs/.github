@@ -31,7 +31,7 @@ Board and list views, a deliverables tab for tracking what actually shipped, mar
 
 Live at **[bobilabs.dev/worktracker/app](https://bobilabs.dev/worktracker/app)**.
 
-<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/work-tracker.png" alt="The Bobi Tracker board in the dark theme: five kanban columns of cards over a banner of thin drawn stems" width="100%">
+<img src="https://raw.githubusercontent.com/Bobi-Labs/.github/main/profile/assets/work-tracker-v2.png" alt="The Bobi Tracker board in the dark theme: five kanban columns of cards over a banner of thin drawn stems" width="100%">
 
 ### [bobi-pursuit](https://github.com/Bobi-Labs/bobi-pursuit)
 
